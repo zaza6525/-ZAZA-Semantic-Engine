@@ -1,0 +1,3 @@
+ZAZA watches local signals, learns from short feedback loops, and turns raw notes into structured reports.
+The semantic engine should stay simple, testable, and safe to run inside an autonomous lab.
+Every improvement must be visible in Git, reproducible from the command line, and free of secrets.

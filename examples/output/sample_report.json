@@ -1,0 +1,65 @@
+{
+  "engine": "ZAZA Semantic Engine",
+  "version": "0.2.0",
+  "generated_at": "2026-05-05T00:00:00+00:00",
+  "input_dir": "examples/input",
+  "files_processed": 1,
+  "totals": {
+    "words": 47,
+    "characters": 298,
+    "unique_words": 43
+  },
+  "average_lexical_density": 0.915,
+  "top_terms": [
+    {
+      "term": "and",
+      "count": 3
+    },
+    {
+      "term": "from",
+      "count": 2
+    },
+    {
+      "term": "the",
+      "count": 2
+    },
+    {
+      "term": "zaza",
+      "count": 1
+    },
+    {
+      "term": "watches",
+      "count": 1
+    },
+    {
+      "term": "local",
+      "count": 1
+    },
+    {
+      "term": "signals",
+      "count": 1
+    },
+    {
+      "term": "learns",
+      "count": 1
+    },
+    {
+      "term": "short",
+      "count": 1
+    },
+    {
+      "term": "feedback",
+      "count": 1
+    }
+  ],
+  "details": [
+    {
+      "source": "sample_thoughts.txt",
+      "word_count": 47,
+      "char_count": 298,
+      "unique_words": 43,
+      "lexical_density": 0.915,
+      "preview": "ZAZA watches local signals, learns from short feedback loops, and turns raw notes into structured reports. The semantic engine should stay simple, testable,..."
+    }
+  ]
+}
